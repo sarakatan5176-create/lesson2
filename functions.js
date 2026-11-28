@@ -7,3 +7,10 @@ function square(n){
 console.log(square(5));
 
 // א2
+function greet(name,greeting="שלום"){
+return `${greeting} ${name}`;
+}
+console.log(greet("שרה","ערב טוב"));
+
+// א3
+
